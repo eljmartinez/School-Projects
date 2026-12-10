@@ -1,0 +1,332 @@
+/*
+Dark green - #0A3323
+Hunter green - #2E6347
+Muted Teal - #95AF9B
+Off White - #FCFBEE
+Rose - #D3968C
+Dark rose - #BC5C4E
+Dark teal - #105666
+*/
+
+/* =========================
+   COLOR PALETTE
+========================= */
+
+:root {
+    --dark-green: #0A3323;
+    --moss-green: #839958;
+    --ivory: #F7F4D5;
+    --lemon: #F3EFBA;
+    --rosy-brown: #D3968C;
+    --rosy-copper: #BC5C4E;
+    --coffee-brown: #1E0E0B;
+    --midnight-green: #105666;
+    --dark-blue: #092C34;
+}
+
+
+/* =========================
+   GENERAL PAGE STYLING
+========================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--ivory);
+    color: var(--dark-green);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* =========================
+   NAVIGATION AND TITLE
+========================= */
+
+#navgrid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    background-color: var(--dark-green);
+    padding: 20px;
+    gap: 20px;
+}
+
+.hero-text {
+    color: var(--ivory);
+}
+
+.hero-text h1 {
+    margin: 0;
+}
+
+.hero-text p {
+    color: var(--ivory);
+}
+
+.navbutton {
+    background-color: var(--moss-green);
+    color: var(--ivory);
+    text-align: center;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.navbutton:hover {
+    background-color: var(--ivory);
+    color: var(--dark-green);
+    transform: scale(1.01);
+}
+
+
+/* =========================
+   HOME AND GOAL GRIDS
+========================= */
+
+.box-grid,
+.goals-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.home-box,
+.goal-box {
+    text-align: center;
+    text-decoration: none;
+    padding: 40px 20px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+
+/* =========================
+   HOME PAGE BOX COLORS
+========================= */
+
+.home-box:nth-child(1) {
+    background-color: var(--moss-green);
+    color: var(--dark-green);
+}
+
+.home-box:nth-child(2) {
+    background-color: var(--midnight-green);
+    color: var(--ivory);
+}
+
+.home-box:nth-child(3) {
+    background-color: var(--rosy-brown);
+    color: var(--coffee-brown);
+}
+
+/* =========================
+   HOME BOX HOVER EFFECTS
+========================= */
+
+.home-box:nth-child(1):hover {
+    background-color: var(--dark-green);
+    color: var(--moss-green);
+    transform: scale(1.01);
+}
+
+.home-box:nth-child(2):hover {
+    background-color: var(--dark-blue);
+    color: var(--ivory);
+    transform: scale(1.01);
+}
+
+.home-box:nth-child(3):hover {
+    background-color: var(--coffee-brown);
+    color: var(--rosy-brown);
+    transform: scale(1.01);
+}
+
+/* =========================
+   GOAL PAGE BOX COLORS
+========================= */
+
+.goal-box:nth-child(1),
+.goal-box:nth-child(5) {
+    background-color: var(--moss-green);
+    color: var(--dark-green);
+}
+
+.goal-box:nth-child(2),
+.goal-box:nth-child(6) {
+    background-color: var(--rosy-brown);
+    color: var(--coffee-brown);
+}
+
+.goal-box:nth-child(3),
+.goal-box:nth-child(4) {
+    background-color: var(--midnight-green);
+    color: var(--ivory);
+}
+
+/* =========================
+   GOAL BOX HOVER EFFECTS
+========================= */
+
+.goal-box:nth-child(1):hover,
+.goal-box:nth-child(5):hover {
+    background-color: var(--dark-green);
+    color: var(--moss-green);
+    transform: scale(1.01);
+}
+
+.goal-box:nth-child(2):hover, 
+.goal-box:nth-child(6):hover {
+    background-color: var(--coffee-brown);
+    color: var(--rosy-brown);
+    transform: scale(1.01);
+}
+
+.goal-box:nth-child(3):hover,
+.goal-box:nth-child(4):hover {
+    background-color: var(--dark-blue);
+    color: var(--lemon);
+    transform: scale(1.01);
+}
+
+/* =========================
+   HOME PAGE SECTIONS
+========================= */
+
+.purpose-statment,
+.why-statment,
+.first-step {
+    padding: 30px;
+    margin: 30px;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+.purpose-statment {
+    border-left: 6px solid var(--moss-green);
+}
+
+.why-statment {
+    border-left: 6px solid var(--midnight-green);
+}
+
+.why-statment h2 {
+    color: var(--dark-blue);
+}
+
+.why-statment a {
+    color: var(--dark-blue);
+}
+
+.first-step {
+    border-left: 6px solid var(--rosy-brown);
+    color: var(--coffee-brown);
+}
+
+
+/* =========================
+   GOALS PAGE SECTIONS
+========================= */
+
+.goals-intro {
+    text-align: center;
+    padding: 30px;
+    color: var(--dark-green);
+}
+
+.goal-section {
+    margin: 30px;
+    padding: 30px;
+    border-radius: 8px;
+    line-height: 1.8;
+    border-left: 6px solid var(--moss-green);
+}
+
+#grocery-bags,
+#food-storage {
+    border-color: var(--moss-green);
+}
+
+#makeup-wipes,
+#cleaning-rags {
+    border-color: var(--rosy-brown);
+}
+
+#cups-bottles,
+#recycle {
+    border-color: var(--midnight-green);
+}
+
+
+/* =========================
+   DOWNLOAD BUTTONS
+========================= */
+
+.download-button,
+.start-button {
+    display: inline-block;
+    background-color: var(--rosy-brown);
+    color: var(--dark-green);
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.download-button:hover,
+.start-button:hover {
+    background-color: var(--midnight-green);
+    color: var(--beige);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: var(--dark-green);
+    color: var(--beige);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+/* =========================
+   MOBILE LAYOUT
+========================= */
+
+@media (max-width: 800px) {
+    .box-grid,
+    .goals-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #navgrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-text {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+    .box-grid,
+    .goals-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
